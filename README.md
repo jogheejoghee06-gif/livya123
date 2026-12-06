@@ -40,3 +40,20 @@ To become a skilled Software Developer and build innovative technology solutions
 - VS Code
 
 
+## 🚀 Featured Projects
+
+### 1. Personal Portfolio Website
+A responsive personal website to showcase my skills, education, projects, and achievements.
+
+**Technologies:** HTML, CSS, JavaScript, Bootstrap
+
+### 2. AI Resume Analyzer & Job Tracker
+A web application that analyzes resumes, identifies skills, and helps users track job applications.
+
+**Technologies:** Python, Flask, MySQL, AI API
+
+### 3. College Placement Portal
+A web application that helps students explore placement opportunities and track their applications.
+
+**Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript
+
