@@ -67,3 +67,6 @@ A web application that helps students explore placement opportunities and track 
 
 Feel free to connect with me for collaboration, learning opportunities, and projects.
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jogheejoghee06-gif&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jogheejoghee06-gif&layout=compact&theme=tokyonight)
