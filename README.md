@@ -57,3 +57,13 @@ A web application that helps students explore placement opportunities and track 
 
 **Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript
 
+## 🌐 Connect With Me
+
+- **LinkedIn:** [My LinkedIn Profile](https://linkedin.com/in/livya-joghee-55b0823)
+- **GitHub:** [My GitHub Profile](https://github.com/YOUR_USERNAME)
+- **Portfolio:** Coming Soon
+
+## 📫 Contact
+
+Feel free to connect with me for collaboration, learning opportunities, and projects.
+
