@@ -14,3 +14,29 @@ I'm a passionate Computer Science student interested in Full Stack Development, 
 ### My Career Goal
 
 To become a skilled Software Developer and build innovative technology solutions.
+
+
+## 💻 Technical Skills
+
+### Programming Languages
+- Java
+- Python
+
+### Frontend Development
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+### Backend Development
+- Python Flask
+
+### Database
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+
